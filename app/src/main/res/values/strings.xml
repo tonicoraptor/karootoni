@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Toni Karoo</string>
+    <string name="extension_name">Toni</string>
+    <string name="wbal_kj">W\' kJ</string>
+    <string name="wbal_kj_desc">W\' restante en kilojulios (modelo de Skiba)</string>
+    <string name="wbal_pct">W\' %</string>
+    <string name="wbal_pct_desc">W\' restante en porcentaje del total</string>
+    <string name="decoupling">Desacople %</string>
+    <string name="decoupling_desc">Desacople potencia/pulso: primera mitad frente a segunda, sin el calentamiento</string>
+</resources>

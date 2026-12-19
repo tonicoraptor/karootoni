@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExtensionInfo
+    displayName="@string/extension_name"
+    icon="@drawable/ic_app"
+    id="toni">
+    <DataType
+        description="@string/wbal_kj_desc"
+        displayName="@string/wbal_kj"
+        graphical="false"
+        icon="@drawable/ic_wbal"
+        previewValue="14.2"
+        typeId="wbal-kj" />
+    <DataType
+        description="@string/wbal_pct_desc"
+        displayName="@string/wbal_pct"
+        graphical="false"
+        icon="@drawable/ic_wbal"
+        previewValue="75"
+        typeId="wbal-pct" />
+    <DataType
+        description="@string/decoupling_desc"
+        displayName="@string/decoupling"
+        graphical="false"
+        icon="@drawable/ic_decoupling"
+        previewValue="3"
+        typeId="decoupling" />
+</ExtensionInfo>
